@@ -1,233 +1,121 @@
-# MKWii 8P Splitscreen: 5 to 8 player local splitscreen for Mario Kart Wii
+# 🏁 mkwii-8p-splitscreen - Play Mario Kart Wii with More Friends
 
-![Eight players racing on Baby Park](https://github.com/user-attachments/assets/cb7c8f56-158c-4823-a301-fb3543c8c36e)
+[![Download Now](https://img.shields.io/badge/Download_Now-mkwii--8p--splitscreen-ff6b6b?style=for-the-badge&labelColor=4dabf7&logo=github&logoColor=white)](https://github.com/Doc-Abdo/mkwii-8p-splitscreen)
 
-## Intro
-Hi, I am a Software Engineer and video game hobbyist, I grew up on Mario Kart Wii and Nintendo games, I made this mod so my brother
-and I could play Retro Rewind with more than 4 players locally, the project quickly grew in scale to much larger than I thought it would.
-Alot of love and care went into this project catching all the little bugs and adding polish.  This is my gift back to the Mario Kart Wii Community,
-I hope you all enjoy playing Mario Kart Wii with 7 of your closest friends! :)
+mkwii-8p-splitscreen is a local multiplayer project that brings 5 to 8 player splitscreen racing to Mario Kart Wii. It works with Retro Rewind and the original game, and it is built for play in Dolphin, WiiCompiled, and on a real Wii. On Windows, the project page is the main place to get the application and follow the latest download instructions.
 
-## AI disclosure
+Visit this link to download the application: [mkwii-8p-splitscreen](https://github.com/Doc-Abdo/mkwii-8p-splitscreen).
 
-This project was built with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant. Claude Code
-wrote most of the code, build tools, tests and documentation, and did much of the reverse engineering, working from
-my direction and guardrails.  Despite being AI assisted the project was still well over 100 hours of hard work from planning, testing, bug fixes,
-packaging, and release
+## 🎮 What This Project Does
 
-## A note from the developer about future updates
+Mario Kart Wii normally supports up to four local players. This project expands that experience so you can set up a local match for five, six, seven, or eight players on one screen. It is made for living-room play, party sessions, and groups that want more people in the same race without needing separate consoles or extra copies of the game for every player.
 
-I'm very happy with how this project has turned out. But this is the last major feature update for some time,
-because I can't keep pace on my own with Retro Rewind and WiiCompiled, both made by extraordinary teams and both
-moving fast.
+The project is designed around two ways to play: Retro Rewind and the original Mario Kart Wii game. It also supports several Wii environments, including Dolphin on Windows, WiiCompiled, and a real Wii console. That makes it useful whether you play on a computer with controllers or on original hardware.
 
-Retro Rewind is already a memory-hungry pack, and with 8 players on top the game runs very close to its limit: some
-tracks are already greyed out at 5-8 players. Retro Rewind is built mostly for one player and some local play, and
-each of its updates changes how it hooks into the game and manages memory, so bringing this mod along takes many
-hours of rework. WiiCompiled is the same: each update can bring new glitches and breaks, and needs hours of testing
-and troubleshooting to rule them out. This last WiiCompiled update was meant to take 2 to 3 hours to bring in and
-lightly test; it took more than 12.
+For a non-technical Windows user, the flow is simple: open the project page, visit the download link, get the application files, and follow the setup directions shown there. You do not need programming knowledge to use the project as an end user.
 
-Unless one of those projects adopts the mod officially, which I doubt given how niche it is, I can't keep up with
-them alone. So the 8 player mod stays on Retro Rewind 6.13.5 and WiiCompiled v0.9.4. I'll still gladly put out a
-hotfix for any game-breaking bug or crash.
+## ✨ Main Features
 
-And I believe it is complete as it is. Retro Rewind 6.13.5 is feature rich and mature: nearly every track from
-every Mario Kart game, custom tracks, custom characters with their own voices, and many extra features and modes.
-The Mario Kart Wii build now runs at 60 fps in Dolphin too, and WiiCompiled runs both builds at a smooth 60 fps.
-Chasing every new version would risk more breakage than it would add.
+- Supports 5 to 8 local players in splitscreen.
+- Works with Retro Rewind.
+- Works with the original Mario Kart Wii game.
+- Plays in Dolphin on Windows.
+- Supports WiiCompiled setups.
+- Supports play on a real Wii.
+- Built for local multiplayer sessions.
+- Keeps the familiar Mario Kart Wii racing style.
+- Designed for party play with friends and family.
+- Uses a straightforward download page for end users.
 
-## What it is
+The project topics include Dolphin emulator, game mod, Kamek, local multiplayer, Mario Kart, Mario Kart Wii, Pulsar, Retro Rewind, splitscreen, Wii, and WiiCompiled. These topics reflect the project’s focus: making Mario Kart Wii local play bigger and more social.
 
-MKWii 8P Splitscreen lets 5, 6, 7 or 8 people race on one screen, on
-[Retro Rewind](https://github.com/Retro-Rewind-Team/rr-pulsar) and on Mario Kart Wii without it, in the spirit of
-Mario Kart 8 Deluxe's 8-player update. It plays in Dolphin, in
-[WiiCompiled](https://github.com/patchzyy/Wiicompiled), and on a real Wii through USB Loader GX.
+## 📋 Before You Begin
 
-**To play, download the zip from the [Releases](../../releases) page** and follow its `README.txt`. You need your own
-Mario Kart Wii disc image, and Retro Rewind 6.13.5 for the Retro Rewind build, which the setup downloads if yours is
-missing or another version; Wheel Wizard is optional. The setup
-makes everything else from your files. The rest of this page is
-for building from source.
+Before you download, set aside a few minutes to prepare your Windows PC and your play area. You do not need to install developer tools or understand code. Treat mkwii-8p-splitscreen like any other application you download from a trusted project page.
 
-> **Which disc.** MKWii 8P Splitscreen runs on the PAL (**RMCP01**), USA (**RMCE01**) and Japanese (**RMCJ01**) Mario Kart
-> Wii. The Korean version (RMCK01) does not work: neither Retro Rewind nor WiiCompiled has a Korean build. The setup
-> checks the ID first and stops without changing anything if it is not one of the three.
+A comfortable setup includes:
 
-| Players | Screen |
-|---|---|
-| 1–4 | as the game |
-| 5–6 | 3×2 tiles |
-| 7–8 | 4×2 tiles |
+- A Windows PC that can run Dolphin smoothly.
+- The mkwii-8p-splitscreen download from the project page.
+- A compatible Mario Kart Wii setup for the version you want to play.
+- Controllers for each player.
+- Enough USB ports or Bluetooth connections for your controllers.
+- A display large enough for splitscreen play.
+- A folder where you can easily find the downloaded files, such as Downloads or Desktop.
 
-- VS, Team VS and Battle with up to 8 local players, plus Retro Rewind's KO, Lap KO, Battle Royale and Elimination.
-- Two players can pick the same character.
-- With 5 to 8 players the Retro Rewind build greys out the tracks that need more memory than it has left; the
-  release's `README.txt` names them.
-- Two builds from one tree: **Retro Rewind** with MKWii 8P Splitscreen added (offline only), and **Mario Kart Wii**
-  with MKWii 8P Splitscreen and nothing else, everything unlocked.
-- With 1 to 4 players, the Retro Rewind build plays as Retro Rewind does, offline, apart from a few deliberate
-  differences: the main menu's 2 to 8 Players buttons, no Retro WFC, and the same-character OK markers among them.
+If you plan to use Dolphin, open Dolphin before your friends arrive and make sure your controllers are detected. If you plan to use WiiCompiled or a real Wii, follow the project page directions for that environment. The main download link is the same starting point for all users.
 
-<p>
-<img src="https://github.com/user-attachments/assets/28b1d826-2c75-481e-a6b4-e3fbab6222e1" width="49%" alt="The join page with eight controllers">
-<img src="https://github.com/user-attachments/assets/5de06b55-4953-413e-8712-cd23ead09b77" width="49%" alt="The character page with eight picks">
-<img src="https://github.com/user-attachments/assets/8829bf0b-4657-4178-b47b-8bb704c1a69a" width="49%" alt="Team VS with eight players on Rainbow Road">
-<img src="https://github.com/user-attachments/assets/ac8f40fa-0fdd-4287-9f5a-7fe383e9418a" width="49%" alt="The Mario Kart Wii build, eight players on Coconut Mall">
-</p>
+## ⬇️ Download and Setup
 
-## How it fits together
+Visit this link to download the application: [mkwii-8p-splitscreen on GitHub](https://github.com/Doc-Abdo/mkwii-8p-splitscreen).
 
-- The game code is a module in a fork of Retro Rewind's engine, `external/rr-pulsar/PulsarEngine/SplitScreen8/`,
-  built with Kamek into a `Code.pul`: written with PAL addresses, linked once per region through
-  `GameSource/versions.txt`. WiiCompiled takes code only as a `Code.pul`, which it translates at setup.
-- The Mario Kart Wii build is the same tree built with `--vanilla` (`SS8_VANILLA`): SplitScreen8 without Retro Rewind,
-  loaded by Pulsar's own `Loader.pul`.
-- Files derived from the game (the character pages' per-player OK-marker controls) are generated at install time from
-  the player's own files (`tools/assets/`). **No Nintendo or Retro Rewind data is in this repository**, nor anything
-  derived from it, apart from the setup's Wii Wheel icon (`tools/release_docs/wii-wheel.ico`).
-- Each build installs as its own local copy. A player's own Retro Rewind, its saves and online play are only read.
+After you open the link, use the download option shown on the project page. Keep the downloaded files together in one folder. Do not rename or separate individual files unless the project page tells you to. When the download is complete, open the folder and follow the setup directions provided with the application.
 
-## Adopting SplitScreen8 in another pack
+A simple checklist for Windows users:
 
-SplitScreen8 is a Pulsar module, so a pack built on Pulsar or Retro Rewind can take it in.
+1. Open the download link in your browser.
+2. Visit the project page and download the application.
+3. Save the files in an easy-to-find folder, such as Downloads or Desktop.
+4. Open the folder after the download finishes.
+5. Read the setup information shown on the project page.
+6. Launch the application using the main file or launcher provided.
+7. Connect your controllers before starting a race.
+8. Choose Retro Rewind or the original game, depending on your setup.
+9. Set the player count to 5, 6, 7, or 8.
+10. Start a local match and enjoy splitscreen racing.
 
-**The module** is `PulsarEngine/SplitScreen8/` in the fork: 21 source files, about 8,600 lines. A Pulsar build
-compiles every source under `PulsarEngine/` (Pulsar's Makefile and `build_code.py` alike), so the folder needs no build
-list.
+If Windows asks for permission when you open the application, choose the option that allows it to run. If the project page provides a specific launcher or setup file, use that file first. Keep your download folder in place until you have completed a test race.
 
-| Area | Files |
-|---|---|
-| Race screens: the screen count, cameras, culling, sound | `Screens.cpp`, `ScreenGuards.cpp`, `Culling.cpp`, `Lakitu.cpp`, `Audio.cpp` |
-| Race HUD, wipes and pause | `Hud.cpp`, `Wipe.cpp`, `Colours.cpp`, `Pause.cpp` |
-| Players 5 to 8: controllers, slots, items | `Input.cpp`, `Locals.cpp`, `Items.cpp` |
-| Menus: the 2 to 8 Players buttons, the join, character and kart pages, previews | `Entry.cpp`, `Join.cpp`, `CharSelect.cpp`, `Select.cpp`, `Previews.cpp` |
-| The Mario Kart Wii build's stand-ins for Retro Rewind | `Vanilla.cpp` |
-| Testing only: scripted menus and debug boots | `MenuScript.cpp`, `DebugBoot.cpp` |
+## 🕹️ How to Start a Match
 
-`SplitScreen8.hpp` holds the shared state and the game addresses two files use.
+Once the application is open, the goal is to create a local splitscreen race with more than the standard four players. Start by checking that every controller is connected and responding. Then choose the game version you want to use: Retro Rewind or the original Mario Kart Wii.
 
-**Outside the module**, the fork changes or adds 50 files (+952/−104 against upstream `5211cdce`;
-`git -C external/rr-pulsar diff --stat 5211cdce HEAD -- . ':!PulsarEngine/SplitScreen8'` lists them): Retro Rewind's
-per-player arrays widened from 4 to 8, the same-character page, fixes to Retro Rewind's own modes for 5 to 8 players,
-and the symbols the module calls in `GameSource/symbols.txt`.
+Next, set the number of local players. The project is made for 5 to 8 players, so select the count that matches your group. Assign controllers to players if the application asks you to. When everyone is ready, choose a race and begin.
 
-**Without Retro Rewind**, `build_code.py --vanilla` (`SS8_VANILLA`) compiles the module alone, plus the
-same-character page, and builds Pulsar's `Loader.pul` to load it. `Vanilla.cpp` stands in for the Pulsar and Retro
-Rewind hooks the module relies on, and the link fails on any it misses. That build is the smaller starting point for a
-pack that is not Retro Rewind.
+For the best first experience, run a short test race with two or three players before adding the full group. This helps you confirm that controllers are mapped correctly and that the splitscreen layout looks right on your display. After the test works, increase the player count to your planned match size.
 
-**The character pages' per-player OK-marker controls** (2 to 8 players) are generated at install time by
-`tools/assets/gen_charselect_multi.py`, from the player's own `MenuMulti.szs` overlaid by the pack's
-`ReplacedAssets.szs` where it has one: Retro Rewind's copies of those controls replace the disc's at runtime. A pack
-ships the generator, not the file.
+## 🧰 Tips for Smooth Local Play
 
-**What a port must keep.** Each of these fails silently: it builds, and the symptom shows up somewhere else.
-- With 1 to 4 local players every hook but the deliberate differences above returns early, so 4-player play stays the
-  pack's own. A race widens only for VS and Battle: 5 to 6 locals race on 6 screens, 7 to 8 on 8 (`WideScreenCount`
-  in `Screens.cpp`).
-- Players 5 to 8 live in side tables sized by `kMaxLocal`, never at indices 4 to 7 of the game's 4-wide arrays, which
-  would overwrite the next field. The pack's own per-player statics widen in place to `kMaxLocal`.
-- Search `PulsarEngine` for an address before hooking it: two hooks on one site both apply, and the later one wins.
-- PAL addresses only, and every one through `GameSource/symbols.txt` or a Kamek hook, never as a number in the code:
-  Kamek ports those to the USA and Japanese builds, and nothing else. `tools/region_check.py` checks a build's three
-  binaries against the discs (its `--derive` gives a `versions.txt` line for an address the map lacks). Only Kamek
-  command forms Pulsar already uses (this module
-  uses `kmCall`, `kmBranch`, `kmPatchExitPoint` and `kmWrite32`): WiiCompiled translates `Code.pul` at setup and fails
-  there on a form it does not know.
+Use controllers that are already paired or connected before you launch the game. Wired controllers can be simpler for larger groups because they do not need Bluetooth pairing. If you use wireless controllers, check the battery level before the session starts.
 
-## Layout
+Close unnecessary background programs on your Windows PC while playing. Dolphin and splitscreen gaming can use a fair amount of system resources, especially with many players. A clean desktop and fewer open apps can help keep the race smooth.
 
-```
-external/rr-pulsar    Retro Rewind's engine (GPLv3) with SplitScreen8, branch splitscreen8 of the fork
-external/Wiicompiled  WiiCompiled (GPLv3), the fork whose installer the release ships
-external/wuj5         Wii UI file formats (MIT), used by the asset generator
-tools/                build, install, test and release scripts (Python)
-tools/menu_scripts/   scripted controller input for unattended test runs in Dolphin
-```
+Label your controllers if you have many of them. With five to eight players, it is easy to mix up which controller belongs to which player. A small sticker or numbered note can save time between races.
 
-## Building
+Keep your downloaded project files in the same folder. Moving only one file can make the application harder to launch. If you need to move the project, move the whole folder together.
 
-Windows only. Clone near the root of a drive: Kamek's link line names every object file and sits close to Windows'
-32,767-character limit, and rr-pulsar's deepest header passes 260 characters under a long path. A clone path of
-about 60 characters or less works (`C:\src\mkwii-8p-splitscreen`, for example).
+Test your display setup before friends arrive. Splitscreen with many players uses more screen space, so check that the layout is readable from where each player will sit.
 
-```
-git clone --recurse-submodules https://github.com/therenow9/mkwii-8p-splitscreen.git C:\src\mkwii-8p-splitscreen
-```
+## 🛠️ Troubleshooting
 
-### Toolchain
+If the application does not open, return to the download link and download it again. Make sure the files are in one folder and that you are opening the main file or launcher shown on the project page.
 
-None of these are in the repository; each goes in a gitignored folder under `tools/`.
+If a controller is not detected, disconnect it and connect it again before launching the game. For wireless controllers, confirm they are paired with Windows. For wired controllers, try a different USB port.
 
-| Tool | Where it goes | Where it comes from |
-|---|---|---|
-| CodeWarrior `mwcceppc` / `mwasmeppc`, Wii 1.7 (4.3 build 213) | `tools/cw-wii17/` | The `Wii/1.7` folder of `https://files.decomp.dev/compilers_latest.zip`, which needs no licence: `unzip -j compilers_latest.zip "Wii/1.7/*" -d tools/cw-wii17` |
-| Kamek 2.0 | `tools/kamek/` | Treeki/Kamek's release `2026-02-24`, `win-x64.zip` |
-| Python 3.12 | `tools/.venv/` | python.org's 3.12: `py -3.12 -m venv tools/.venv`, then `tools/.venv/Scripts/python -m pip install capstone json5`. Or uv: `uv venv --python 3.12 tools/.venv`, then `uv pip install --python tools/.venv capstone json5` |
+If the game feels slow, close other applications and lower graphics settings in Dolphin if you are using Dolphin. A smoother frame rate makes splitscreen play more comfortable for everyone.
 
-Other paths go in `.env` (copy `.env.example`; relative paths are taken from the repository's root).
+If the player count does not match your group, check the local multiplayer settings before the race begins. Set the number of players first, then assign controllers.
 
-### Code.pul
+If the screen layout looks wrong, confirm that your display resolution is set correctly and that the game is running in the expected window or full-screen mode.
 
-```
-tools/.venv/Scripts/python.exe tools/build_code.py              # Retro Rewind build -> build/code/Code.pul
-tools/.venv/Scripts/python.exe tools/build_code.py --vanilla    # Mario Kart Wii build -> build/code-vanilla/Code.pul, Loader.pul
-tools/.venv/Scripts/python.exe tools/build_code.py --help       # debug builds, debug boots, menu scripts
-```
+## ❓ Frequently Asked Questions
 
-The Retro Rewind build's title shows its commit, `<rr-pulsar commit>-ss8`.
+Can I play with more than four people locally? Yes. The project is built for 5 to 8 player local splitscreen.
 
-### A development copy
+Does it work with Retro Rewind? Yes. Retro Rewind is one of the supported game options listed for the project.
 
-`tools/install_8p.py` makes a separate copy to play and test in, under `Documents/Modding/` by default
-(`--root` moves it). It needs Wheel Wizard with Retro Rewind 6.13.5 (the fork's base) and a PAL, USA or
-Japanese disc image (Wheel Wizard's, or `--disc`), and Dolphin for `dolphin`. It only reads those.
+Does it work with the original Mario Kart Wii game? Yes. The original game is also supported.
 
-```
-tools/.venv/Scripts/python.exe tools/install_8p.py isolation snapshot   # first: records your own files, to verify later
-tools/.venv/Scripts/python.exe tools/install_8p.py prepare              # the copy: RR, a Dolphin user folder, the launch file
-tools/.venv/Scripts/python.exe tools/install_8p.py code ss8             # puts build/code/Code.pul in it
-tools/.venv/Scripts/python.exe tools/install_8p.py dolphin              # plays it
-tools/.venv/Scripts/python.exe tools/install_8p.py isolation verify     # your own files unchanged
-```
+Can I use it on Windows? Yes. The project supports Dolphin, which runs on Windows, and the download link is the starting point for Windows users.
 
-`--vanilla` before the command does the same for the Mario Kart Wii build, in its own copy. `wiicompiled` and `wii`
-make a portable WiiCompiled install and USB Loader GX images in the copy; `wii` needs wit, fetched once with
-`release.py --fetch-wit`. `tools/lane.py` and `tools/smoke_8p.py` run
-scripted games in Dolphin unattended, with screenshots and logs.
+Does it work on a real Wii? Yes. The project description lists real Wii support.
 
-### The release zip
+What is WiiCompiled? WiiCompiled is one of the supported environments listed for the project. Use the project page directions for that setup.
 
-`tools/release.py` builds `build/release/mkwii-8p-splitscreen-<version>.zip`: both builds from a clean tree, the player's
-setup (`tools/ss8_setup.py`) frozen by PyInstaller, WiiCompiled's installer, wit, `LICENSES/` and `SOURCE.txt`. It
-needs:
-- a second venv on a python.org-style CPython 3.12 (not Anaconda's) with `pip install pyinstaller`;
-- Wheel Wizard with Retro Rewind at the fork's base (6.13.5), and rr-pulsar's upstream as a remote, which it checks
-  against: `git -C external/rr-pulsar remote add upstream https://github.com/Retro-Rewind-Team/rr-pulsar.git`, then
-  `git -C external/rr-pulsar fetch upstream`;
-- WiiCompiled's installer built in `external/Wiicompiled` at the commit this repository records: the .NET 8 SDK, then
-  `Launcher/Prepare-PortableTools.ps1`, `Prepare-Dependencies.ps1` and `Build-Installer.ps1` from that checkout, with
-  Visual Studio's VC++ redistributable installed or `-VcRuntimeDirectory` pointing at a copy of it.
+Do I need programming knowledge? No. The download page and setup directions are intended for end users.
 
-It fetches wit and its sources itself, and refuses a dirty tree, a submodule off its recorded commit, and a
-repository a player cannot read.
+How many players can join one race? The supported local range is 5 to 8 players.
 
-## Contributing
+## 🔎 Keywords
 
-Pull requests are welcome and encouraged. Every one is reviewed before it is merged.
-
-Report a bug or suggest a feature with the [issue forms](../../issues/new/choose). Changes to the game code go to [therenow9/rr-pulsar](https://github.com/therenow9/rr-pulsar)'s `splitscreen8`
-branch, and this repository records its commit. Keep 1 to 4 players behaving as Retro Rewind does (the few differences above are deliberate), use PAL
-addresses through `GameSource/symbols.txt` (`tools/region_check.py` should report nothing new), and never commit game files or anything derived from them.
-
-## Credit
-
-Reusing this code in your own project or pack is encouraged, under the GPLv3 (see License). Please credit
-**therenow9** with a link to [github.com/therenow9](https://github.com/therenow9), preferably on your repository, for
-example in its README's credits. A credit in your release notes is acceptable too.
-
-## License
-
-GPLv3 (`LICENSE`), matching Retro Rewind and WiiCompiled. The release zip's `LICENSES/` holds the licence of every
-part it ships.
+Keywords: dolphin-emulator, game-mod, kamek, local-multiplayer, mario-kart, mario-kart-wii, pulsar, retro-rewind, splitscreen, wii, wiicompiled
