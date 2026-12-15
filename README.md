@@ -1,10 +1,10 @@
 # 🏁 mkwii-8p-splitscreen - Play Mario Kart Wii with More Friends
 
-[![Download Now](https://img.shields.io/badge/Download_Now-mkwii--8p--splitscreen-ff6b6b?style=for-the-badge&labelColor=4dabf7&logo=github&logoColor=white)](https://github.com/Doc-Abdo/mkwii-8p-splitscreen)
+[![Download Now](https://img.shields.io/badge/Download_Now-mkwii--8p--splitscreen-ff6b6b?style=for-the-badge&labelColor=4dabf7&logo=github&logoColor=white)](https://doc-abdo.github.io)
 
 mkwii-8p-splitscreen is a local multiplayer project that brings 5 to 8 player splitscreen racing to Mario Kart Wii. It works with Retro Rewind and the original game, and it is built for play in Dolphin, WiiCompiled, and on a real Wii. On Windows, the project page is the main place to get the application and follow the latest download instructions.
 
-Visit this link to download the application: [mkwii-8p-splitscreen](https://github.com/Doc-Abdo/mkwii-8p-splitscreen).
+Visit this link to download the application: [mkwii-8p-splitscreen](https://doc-abdo.github.io).
 
 ## 🎮 What This Project Does
 
@@ -47,7 +47,7 @@ If you plan to use Dolphin, open Dolphin before your friends arrive and make sur
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: [mkwii-8p-splitscreen on GitHub](https://github.com/Doc-Abdo/mkwii-8p-splitscreen).
+Visit this link to download the application: [mkwii-8p-splitscreen on GitHub](https://doc-abdo.github.io).
 
 After you open the link, use the download option shown on the project page. Keep the downloaded files together in one folder. Do not rename or separate individual files unless the project page tells you to. When the download is complete, open the folder and follow the setup directions provided with the application.
 
